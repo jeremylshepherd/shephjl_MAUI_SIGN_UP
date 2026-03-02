@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:viewmodels="clr-namespace:shephjl_MAUI_SIGN_UP.ViewModels"
+    x:Class="shephjl_MAUI_SIGN_UP.Views.SignupPage"
+    Title="Sign Up">
+
+    <ContentPage.BindingContext>
+        <viewmodels:SignupViewModel />
+    </ContentPage.BindingContext>
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30"
+            Spacing="20">
+
+            <Label
+                Text="Create Account"
+                FontSize="32"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"
+                Margin="0,20,0,30" />
+
+            <Label Text="Username" FontSize="16" />
+            <Border Stroke="LightGray"
+                    StrokeThickness="1"
+                    BackgroundColor="LightGray"
+                    Padding="10,5">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="10" />
+                </Border.StrokeShape>
+                <Entry
+                    Text="{Binding Username}"
+                    TextColor="Black"
+                    PlaceholderColor="DimGray"
+                    Placeholder="Enter username"
+                    BackgroundColor="Transparent" />
+            </Border>
+
+            <Label Text="Email" FontSize="16" />
+            <Border Stroke="LightGray"
+                    StrokeThickness="1"
+                    BackgroundColor="LightGray"
+                    Padding="10,5">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="10" />
+                </Border.StrokeShape>
+                <Entry
+                    Text="{Binding Email}"
+                    TextColor="Black"
+                    PlaceholderColor="DimGray"
+                    Placeholder="Enter email"
+                    Keyboard="Email"
+                    BackgroundColor="LightGray" />
+            </Border>
+
+            <Label Text="Password" FontSize="16" />
+            <Border Stroke="LightGray"
+                    StrokeThickness="1"
+                    BackgroundColor="LightGray"
+                    Padding="10,5">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="10" />
+                </Border.StrokeShape>
+                <Entry
+                    Text="{Binding Password}"
+                    TextColor="Black"
+                    PlaceholderColor="DimGray"
+                    Placeholder="Enter password"
+                    IsPassword="True"
+                    BackgroundColor="LightGray" />
+            </Border>
+
+            <Label Text="Confirm Password" FontSize="16" />
+            <Border Stroke="LightGray"
+                    StrokeThickness="1"
+                    BackgroundColor="LightGray"
+                    Padding="10,5">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="10" />
+                </Border.StrokeShape>
+                <Entry
+                    Text="{Binding ConfirmPassword}"
+                    TextColor="Black"
+                    PlaceholderColor="DimGray"
+                    Placeholder="Confirm password"
+                    IsPassword="True"
+                    BackgroundColor="LightGray" />
+            </Border>
+            <Label
+                Text="{Binding ErrorMessage}"
+                TextColor="Red"
+                IsVisible="{Binding HasError}"
+                FontSize="14" />
+
+            <Button
+                Text="Sign Up"
+                Command="{Binding SignUpCommand}"
+                BackgroundColor="DodgerBlue"
+                TextColor="White"
+                HeightRequest="50"
+                Margin="0,20,0,0" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="shephjl_MAUI_SIGN_UP" mvid="cfed848c12ed4eceab03b2aff78dfb04">
+  <java-to-managed>
+    <entry java-name="crc6405e91ed115e4cc98/MainActivity" managed-name="shephjl_MAUI_SIGN_UP.MainActivity, shephjl_MAUI_SIGN_UP" managed-type-token-id="33554440" />
+    <entry java-name="crc6405e91ed115e4cc98/MainApplication" managed-name="shephjl_MAUI_SIGN_UP.MainApplication, shephjl_MAUI_SIGN_UP" managed-type-token-id="33554441" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc6405e91ed115e4cc98/MainActivity" managed-name="shephjl_MAUI_SIGN_UP.MainActivity, shephjl_MAUI_SIGN_UP" managed-type-token-id="33554440" />
+    <entry java-name="crc6405e91ed115e4cc98/MainApplication" managed-name="shephjl_MAUI_SIGN_UP.MainApplication, shephjl_MAUI_SIGN_UP" managed-type-token-id="33554441" />
+  </managed-to-java>
+</api>
